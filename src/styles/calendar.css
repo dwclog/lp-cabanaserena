@@ -1,0 +1,56 @@
+.availability { padding-block: calc(var(--header) + clamp(2.5rem, 6vw, 5rem)) var(--space-section); }
+.availability__head { display: grid; gap: 1rem; margin-bottom: 2.5rem; color: var(--deep); }
+.availability__head p { color: var(--ink); max-width: 52ch; }
+.availability__layout { display: grid; gap: 1.5rem; }
+.availability__calendar { background: var(--white); border-radius: var(--radius); padding: clamp(0.75rem, 3vw, 2.25rem); min-width: 0; }
+.availability__loading { padding: 4rem 1rem; text-align: center; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-bottom: 1.5rem; font-size: 0.9rem; }
+.legend li { display: flex; align-items: center; gap: 0.5rem; }
+.swatch { width: 1.15rem; height: 1.15rem; border-radius: var(--radius-small); }
+.swatch--free { background: var(--mist); border: 1px solid var(--soft); }
+.swatch--blocked { background: linear-gradient(135deg, transparent 44%, #6b6b63 45% 55%, transparent 56%) var(--stone); }
+.swatch--selected { background: var(--deep); }
+.swatch--pending { border: 2px dashed #9a6a12; }
+
+.calendar { position: relative; }
+.calendar__months { display: grid; gap: 2.5rem; }
+.calendar__months--2 { grid-template-columns: 1fr 1fr; }
+.calendar__nav { position: absolute; top: 0; z-index: 1; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border-radius: 50%; color: var(--deep); }
+.calendar__nav.glass { --tint: rgb(133 164 124 / 0.18); --tint-hover: rgb(133 164 124 / 0.36); --edge: rgb(89 118 83 / 0.35); --gloss: 0.6; }
+.calendar__nav:disabled { opacity: 0.35; }
+.calendar__nav--prev { left: 0; }
+.calendar__nav--next { right: 0; }
+.month__title { display: grid; place-items: center; height: 2.75rem; margin-bottom: 1.25rem; padding-inline: 3rem; font-family: var(--serif); font-size: 1.5rem; font-weight: 400; color: var(--deep); }
+.month__title::first-letter { text-transform: uppercase; }
+.month__grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(2px, 0.7vw, 6px); }
+.month__weekday { text-align: center; font-size: 0.8rem; text-decoration: none; padding-bottom: 0.35rem; color: var(--mid); }
+.day {
+  position: relative; aspect-ratio: 1; min-height: 2.5rem; padding: 0;
+  display: grid; place-items: center; border: 1px solid transparent; border-radius: var(--radius-small);
+  background: none; font-variant-numeric: tabular-nums; transition: background-color 0.2s, border-color 0.2s;
+}
+.day--free { background: var(--mist); border-color: #c5d6bd; }
+.day--free:hover { border-color: var(--deep); }
+.day--blocked { background: linear-gradient(135deg, transparent 47%, rgb(8 9 8 / 0.4) 48% 52%, transparent 53%) var(--stone); color: #45453f; }
+.day--blocked span { background: var(--stone); padding-inline: 0.15rem; line-height: 1.2; }
+.day--past { color: #8d8d85; }
+.day--today::after { content: ''; position: absolute; bottom: 12%; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.day--between { background: #cfe0c6; border-color: var(--soft); }
+.day--selected, .day--selected:hover { background: var(--deep); border-color: var(--deep); color: var(--white); }
+.day:disabled { cursor: default; }
+
+.request { align-self: start; display: grid; gap: 1.25rem; background: var(--deep); color: var(--mist); border-radius: var(--radius); padding: 1.75rem; }
+.request dl { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; border-block: 1px solid rgb(243 249 237 / 0.2); padding-block: 1rem; }
+.request dt { font-size: 0.85rem; opacity: 0.75; }
+.request dd { font-family: var(--serif); font-size: 1.2rem; line-height: 1.35; }
+.request .btn--solid { --tint: rgb(243 249 237 / 0.84); --tint-hover: var(--white); --fg: var(--deep); --gloss: 0.5; }
+.request .link-button { justify-self: center; }
+.request__notice { background: var(--mist); color: var(--ink); border-radius: var(--radius-small); padding: 0.75rem 1rem; font-size: 0.93rem; }
+.request__payment { font-size: 0.88rem; opacity: 0.85; }
+.alert { display: grid; gap: 1rem; justify-items: start; padding: 1.25rem; margin-bottom: 1rem; border-radius: var(--radius); background: #fbeae6; color: #6d241b; }
+@media (min-width: 980px) {
+  .availability__layout { grid-template-columns: minmax(0, 1fr) 21rem; }
+  .request { position: sticky; top: calc(var(--header) + 1.5rem); }
+}
+@media (min-width: 600px) { .day { aspect-ratio: auto; height: 3.4rem; } }
+@media (max-width: 399px) { .availability .wrap { width: calc(100% - 1.5rem); } .availability__calendar { padding: 0.6rem; } .day { min-height: 2.4rem; } }

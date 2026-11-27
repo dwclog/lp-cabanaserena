@@ -1,0 +1,129 @@
+/* ---------- Identidade ---------- */
+:root {
+  --deep: #263d2d;
+  --mid: #597653;
+  --soft: #85a47c;
+  --mist: #f3f9ed;
+  --white: #ffffff;
+  --ink: #080908;
+  --stone: #d8d8d0;
+
+  --serif: 'Newsreader Variable', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Instrument Sans Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --gutter: clamp(1.25rem, 4.5vw, 4rem);
+  --space-section: clamp(5rem, 10vw, 9.5rem);
+  --radius: 18px;
+  --radius-small: 8px;
+  --radius-frame: clamp(18px, 2.2vw, 30px);
+  --header: 4.75rem;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --spring: cubic-bezier(0.3, 1.45, 0.5, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--mist);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+body.no-scroll { overflow: hidden; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+img, svg, iframe { display: block; max-width: 100%; }
+a { color: inherit; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--soft); outline-offset: 3px; }
+main:focus { outline: none; }
+
+.wrap { width: min(100% - 2 * var(--gutter), 82rem); margin-inline: auto; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+.skip { position: fixed; top: -10rem; left: 1rem; z-index: 100; background: var(--white); padding: 0.6rem 1rem; }
+.skip:focus { top: 1rem; }
+
+/* ---------- Tipografia ---------- */
+.title {
+  font-family: var(--serif);
+  font-weight: 330;
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.title--hero { font-size: clamp(3rem, 8.5vw, 7.5rem); line-height: 0.98; letter-spacing: -0.025em; }
+.title--xl { font-size: clamp(2.7rem, 6vw, 5.5rem); line-height: 1; }
+.title--md { font-size: clamp(2rem, 3.4vw, 2.9rem); }
+.title--sm { font-size: clamp(1.55rem, 2.2vw, 1.9rem); font-weight: 380; line-height: 1.15; }
+
+/* ---------- Botões ---------- */
+.btn { --fg: currentColor; display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+  min-height: 3rem; padding: 0.65rem 1.5rem; border-radius: 999px; color: var(--fg);
+  font-size: 0.95rem; font-weight: 500; line-height: 1.2; text-align: center; text-decoration: none; }
+.btn:disabled { opacity: 0.6; }
+/* cada variante muda só a cor do vidro, o texto e a borda */
+.btn--solid { --tint: rgb(38 61 45 / 0.84); --tint-hover: rgb(62 91 62 / 0.9); --fg: var(--white); --gloss: 0.16; }
+.btn--light { --tint: rgb(243 249 237 / 0.88); --tint-hover: rgb(255 255 255 / 0.96); --fg: var(--deep); --gloss: 0.5; }
+.btn--outline, .btn--white { --tint: rgb(255 255 255 / 0.11); --tint-hover: rgb(255 255 255 / 0.22); --fg: var(--white); }
+.btn--quiet { --tint: rgb(133 164 124 / 0.16); --tint-hover: rgb(133 164 124 / 0.32); --fg: var(--deep); --edge: rgb(89 118 83 / 0.38); --gloss: 0.55; }
+.btn--danger { --tint: rgb(164 69 58 / 0.1); --tint-hover: rgb(164 69 58 / 0.22); --fg: #8c2f25; --edge: rgb(140 47 37 / 0.4); --gloss: 0.5; }
+.btn--small { min-height: 2.5rem; padding: 0.4rem 0.9rem; font-size: 0.875rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.link-button {
+  background: none; border: 0; padding: 0.5rem; text-decoration: underline;
+  text-underline-offset: 4px; font-size: 0.9rem;
+}
+
+/* ---------- Fotografias ---------- */
+.photo { position: relative; display: block; overflow: hidden; background: var(--mid); border-radius: var(--radius); }
+.photo img {
+  position: absolute; inset: 0; width: 100%; height: 100%; max-width: none;
+  object-fit: cover; opacity: 0; transition: opacity 0.7s var(--ease), transform 1.2s var(--ease);
+}
+.photo img.is-loaded { opacity: 1; }
+.photo__placeholder { position: absolute; inset: 0; }
+.ridge { width: 100%; height: 100%; }
+.photo__label {
+  position: absolute; left: 0.75rem; bottom: 0.75rem; max-width: calc(100% - 1.5rem);
+  display: grid; padding: 0.55rem 0.85rem; border-radius: var(--radius-small);
+  background: rgb(8 9 8 / 0.62); color: var(--mist); line-height: 1.35; text-align: left;
+}
+.photo__label strong { font-family: var(--serif); font-weight: 420; font-size: 1.05rem; }
+.photo__label span { font-size: 0.75rem; opacity: 0.85; }
+
+/* ---------- Animação de entrada ---------- */
+.reveal { opacity: 0; transform: translateY(1.5rem); transition: opacity 0.8s var(--ease), transform 0.8s var(--ease); }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+.loading {
+  min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 1rem;
+  padding: 2rem; text-align: center; background: var(--deep); color: var(--mist);
+}
+.loading .logo__image { width: 9rem; }
+.logo { display: inline-flex; align-items: center; color: inherit; }
+.logo__image {
+  display: block; width: 6.5rem; aspect-ratio: 1200 / 749;
+  background-color: currentColor;
+  -webkit-mask: url('/images/logo/logo-cabana-serena.png') center / contain no-repeat;
+  mask: url('/images/logo/logo-cabana-serena.png') center / contain no-repeat;
+}
+.logo--mark .logo__image {
+  width: 4.6rem; aspect-ratio: 901 / 572;
+  -webkit-mask-image: url('/images/logo/marca-cabana-serena.png');
+  mask-image: url('/images/logo/marca-cabana-serena.png');
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
+  .reveal { opacity: 1; transform: none; }
+}
