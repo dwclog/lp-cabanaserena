@@ -1,0 +1,383 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "updatedAt": "2026-11-27T13:19:55.765Z",
+    "revisions": {
+      "availability": 5,
+      "tariff": 0,
+      "amenities": 0,
+      "outdoor": 0,
+      "childrenInfo": 0,
+      "faq": 0,
+      "gallery": 1,
+      "generalInfo": 2
+    }
+  },
+  "availability": {
+    "blockedDates": [
+      "2026-11-28",
+      "2026-11-29",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-31",
+      "2027-02-01",
+      "2027-02-02"
+    ]
+  },
+  "tariff": {
+    "weekdays": {
+      "title": "Segunda a quinta-feira",
+      "rows": [
+        {
+          "id": "semana-2",
+          "label": "2 diárias (casal)",
+          "price": 950
+        },
+        {
+          "id": "semana-3",
+          "label": "3 diárias (casal)",
+          "price": 1300
+        },
+        {
+          "id": "semana-extra",
+          "label": "Diária extra por pessoa",
+          "price": 120
+        }
+      ]
+    },
+    "weekends": {
+      "title": "Sexta, sábado, domingo, feriados e vésperas",
+      "rows": [
+        {
+          "id": "fds-1",
+          "label": "1 diária (casal)",
+          "price": 770
+        },
+        {
+          "id": "fds-2",
+          "label": "2 diárias (casal)",
+          "price": 1200
+        },
+        {
+          "id": "fds-3",
+          "label": "3 diárias (casal)",
+          "price": 1600
+        },
+        {
+          "id": "fds-extra",
+          "label": "Diária extra por pessoa",
+          "price": 170
+        }
+      ]
+    },
+    "holidays": {
+      "sameAsWeekends": true,
+      "title": "Feriados e vésperas",
+      "rows": [
+        {
+          "id": "feriado-1",
+          "label": "1 diária (casal)",
+          "price": 770
+        },
+        {
+          "id": "feriado-2",
+          "label": "2 diárias (casal)",
+          "price": 1200
+        },
+        {
+          "id": "feriado-3",
+          "label": "3 diárias (casal)",
+          "price": 1600
+        },
+        {
+          "id": "feriado-extra",
+          "label": "Diária extra por pessoa",
+          "price": 170
+        }
+      ]
+    },
+    "paymentConditions": [
+      "30% do valor na reserva.",
+      "Restante no check-in.",
+      "Pagamento somente via PIX."
+    ]
+  },
+  "packages": [],
+  "amenities": [
+    {
+      "id": "quarto",
+      "title": "Quarto",
+      "image": "/images/comodidades/quarto.jpg",
+      "imageAlt": "Quarto da Cabana Serena",
+      "items": [
+        "Ar-condicionado",
+        "Suíte com cama queen",
+        "Lençóis, mantas e toalhas disponíveis",
+        "Vista para os morros"
+      ],
+      "courtesy": []
+    },
+    {
+      "id": "banheiros",
+      "title": "Banheiros",
+      "image": "/images/comodidades/banheiro.jpg",
+      "imageAlt": "Banheiro da Cabana Serena",
+      "items": [
+        "Chuveiro elétrico",
+        "Sabonete",
+        "Shampoo",
+        "Condicionador"
+      ],
+      "courtesy": []
+    },
+    {
+      "id": "cozinha",
+      "title": "Cozinha",
+      "image": "/images/comodidades/cozinha.jpg",
+      "imageAlt": "Cozinha da Cabana Serena",
+      "items": [
+        "Ilha central com cooktop",
+        "Forno elétrico",
+        "Air fryer",
+        "Geladeira",
+        "Adega climatizada",
+        "Cafeteira",
+        "Liquidificador",
+        "Sanduicheira",
+        "Utensílios para preparar e servir refeições",
+        "Mesa de jantar para 8 lugares"
+      ],
+      "courtesy": [
+        "Café",
+        "Açúcar",
+        "Sal",
+        "Óleo"
+      ]
+    },
+    {
+      "id": "sala",
+      "title": "Sala",
+      "image": "/images/comodidades/sala.jpg",
+      "imageAlt": "Sala da Cabana Serena",
+      "items": [
+        "Ar-condicionado",
+        "Sofá-cama",
+        "Smart TV de 60 polegadas",
+        "Lareira"
+      ],
+      "courtesy": []
+    }
+  ],
+  "outdoor": [
+    {
+      "id": "quintal",
+      "title": "Quintal",
+      "image": "/images/area-externa/quintal.jpg",
+      "imageAlt": "Quintal da Cabana Serena",
+      "items": [
+        "Firepit",
+        "Balanços",
+        "Chuveiro"
+      ],
+      "courtesy": []
+    },
+    {
+      "id": "pergolado",
+      "title": "Pergolado",
+      "image": "/images/area-externa/pergolado.jpg",
+      "imageAlt": "Pergolado da Cabana Serena",
+      "items": [
+        "Churrasqueira",
+        "Fogareiro",
+        "Mesa de jantar",
+        "Redes",
+        "Grelha e espetos"
+      ],
+      "courtesy": []
+    },
+    {
+      "id": "piscina",
+      "title": "Piscina",
+      "image": "/images/area-externa/piscina.jpg",
+      "imageAlt": "Piscina da Cabana Serena",
+      "items": [
+        "Hidromassagem",
+        "Cascata",
+        "Cadeiras de sol"
+      ],
+      "courtesy": []
+    }
+  ],
+  "childrenInfo": [
+    {
+      "id": "camping",
+      "title": "Barraca de camping",
+      "image": "/images/criancas/barraca.jpg",
+      "imageAlt": "Barraca de camping montada no espaço",
+      "text": "As crianças podem aproveitar a experiência de acampar no próprio espaço.",
+      "items": []
+    },
+    {
+      "id": "jogos",
+      "title": "Jogos",
+      "image": "/images/criancas/jogos.jpg",
+      "imageAlt": "Jogos disponíveis no espaço",
+      "text": "",
+      "items": [
+        "Dardos",
+        "Bola de vôlei",
+        "Raquetes de frescobol",
+        "Outros jogos disponíveis"
+      ]
+    },
+    {
+      "id": "pesca",
+      "title": "Pesca",
+      "image": "/images/criancas/pesca.jpg",
+      "imageAlt": "Lago artificial do condomínio",
+      "text": "A Cabana Serena não possui acesso direto ao Rio Aquidauana. O condomínio possui um pequeno lago artificial para pesca, proporcionando uma atividade diferente e divertida.",
+      "items": []
+    },
+    {
+      "id": "mais",
+      "title": "Mais atrações",
+      "image": "/images/criancas/espaco-infantil.jpg",
+      "imageAlt": "Momentos em família no quintal",
+      "text": "",
+      "items": [
+        "Brincadeiras no quintal",
+        "Marshmallows na fogueira",
+        "Jogos de baralho",
+        "Dominó"
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "foto-01",
+      "image": "/images/galeria/galeria-01.jpg",
+      "alt": "Vista geral da Cabana Serena"
+    },
+    {
+      "id": "foto-02",
+      "image": "/images/galeria/galeria-02.jpg",
+      "alt": "Cozinha"
+    },
+    {
+      "id": "foto-03",
+      "image": "/images/galeria/galeria-03.jpg",
+      "alt": "Sala"
+    },
+    {
+      "id": "foto-04",
+      "image": "/images/galeria/galeria-04.jpg",
+      "alt": "Quarto"
+    },
+    {
+      "id": "foto-05",
+      "image": "/images/galeria/galeria-05.jpg",
+      "alt": "Cozinha"
+    },
+    {
+      "id": "foto-06",
+      "image": "/images/galeria/galeria-06.jpg",
+      "alt": "Cozinha"
+    },
+    {
+      "id": "foto-07",
+      "image": "/images/galeria/galeria-07.jpg",
+      "alt": "Pergolado"
+    }
+  ],
+  "faq": [
+    {
+      "id": "tarifario",
+      "question": "Como funciona o tarifário?",
+      "answer": "Os valores variam conforme os dias da semana e a quantidade de diárias. Consulte a seção Tarifário nesta página."
+    },
+    {
+      "id": "pagamento",
+      "question": "Qual é a forma de pagamento?",
+      "answer": "São pagos 30% do valor na reserva e o restante no check-in. O pagamento é feito somente via PIX."
+    },
+    {
+      "id": "criancas",
+      "question": "A Cabana Serena tem atrações para crianças?",
+      "answer": "Sim. Há barraca de camping, jogos, brincadeiras no quintal, marshmallows na fogueira, baralho e dominó, além do lago artificial do condomínio para pesca."
+    },
+    {
+      "id": "comodidades",
+      "question": "Quais comodidades o espaço oferece?",
+      "answer": "Quarto, banheiros, cozinha, sala e área externa com quintal, pergolado e piscina. Os itens de cada ambiente estão nas seções Comodidades e Viva o lado de fora."
+    },
+    {
+      "id": "checkin",
+      "question": "Quais são os horários de check-in e check-out?",
+      "answer": ""
+    },
+    {
+      "id": "regras",
+      "question": "Quais são as regras do espaço?",
+      "answer": ""
+    },
+    {
+      "id": "reservas",
+      "question": "Como faço uma reserva?",
+      "answer": "Consulte as datas no calendário de disponibilidade e envie sua solicitação pelo WhatsApp. Na reserva são pagos 30% do valor, via PIX."
+    },
+    {
+      "id": "cancelamento",
+      "question": "Como funcionam os cancelamentos?",
+      "answer": ""
+    }
+  ],
+  "generalInfo": {
+    "whatsapp": "556798291670",
+    "instagram": "cabana.serena",
+    "address": "Estrada Parque de Piraputanga, km 34 - Piraputanga, Aquidauana - MS, 79022-000",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4491.715814071314!2d-55.617200100000005!3d-20.489038099999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x947df167cd326fe3%3A0x5401a5f1d4ae0343!2sCabana%20Serena!5e1!3m2!1spt-BR!2sbr!4v1795784965742!5m2!1spt-BR!2sbr",
+    "accessInfo": "",
+    "references": "",
+    "heroPhrase": "Um refúgio para desacelerar, se conectar e viver momentos especiais.",
+    "heroText": "Lazer e hospedagem pensados principalmente para casais, com conforto, privacidade e contato com a natureza.",
+    "heroImage": "/images/hero/hero-cabana-serena.jpg",
+    "aboutTitle": "Natureza",
+    "aboutText": "Mais do que um lugar para descansar, a Cabana Serena é um convite para viver momentos especiais. Um espaço pensado para proporcionar conforto, privacidade e conexão com a natureza.",
+    "aboutImage": "/images/apresentacao/apresentacao-principal.jpg",
+    "aboutDetailImage": "/images/apresentacao/apresentacao-detalhe.jpg",
+    "childrenIntro": "Para as crianças, há o que fazer no quintal, na mesa e no lago do condomínio.",
+    "ctaText": "Seu próximo momento especial começa aqui.",
+    "ctaImage": "/images/hero/cta-final.jpg"
+  }
+}
